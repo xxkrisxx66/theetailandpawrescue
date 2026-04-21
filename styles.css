@@ -1,0 +1,147 @@
+/*start of the css*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/*header*/
+header {
+  background: #3bb3d6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+/*nav*/
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s all ease-in-out;
+}
+
+nav a:hover{
+  background-color: rgb(4, 37, 128);
+}
+/*donate*/
+.donate {
+  background: #0c4a8a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s all ease-in-out;
+}
+
+.donate:hover {
+  background-color: rgb(39, 81, 198);
+}
+
+/*psa*/
+.psa {
+  height: 400px;
+  background-image: url(img/dog1.png);
+  align-items: center;
+  padding-left: 50px;
+}
+
+.psa-text {
+  background: #1c6ea4;
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+.psa-text h1 {
+  font-size: 28px;
+}
+
+/*psa*/
+.another-psa {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.another-psa h2 {
+  background: #1c6ea4;
+  color: white;
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+/*news*/
+.news {
+  padding: 20px 40px;
+  text-align: center;
+}
+
+.news h3 {
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  width: 300px;
+  border: 3px solid #1c6ea4;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h4 {
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  text-align: left;
+}
+
+/*footer*/
+footer {
+  background: #3bb3d6;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.contact p {
+  font-size: 12px;
+}

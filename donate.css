@@ -1,0 +1,162 @@
+/*start of the css*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/*header*/
+header {
+  background: #3bb3d6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+/*nav*/
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s all ease-in-out;
+}
+
+nav a:hover{
+  background-color: rgb(4, 37, 128);
+}
+
+/*donate*/
+.donate-btn {
+  background: #0c4a8a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s all ease-in-out;
+}
+
+.donate-btn:hover{
+  background-color: rgb(39, 81, 198);
+}
+
+/*intro*/
+.intro {
+  text-align: center;
+  padding: 30px;
+  font-size: 20px;
+}
+
+/*donation section of the website*/
+.donation-section {
+  display: flex;
+  justify-content: center;
+}
+
+.donation-box {
+  background: #3b9ed0;
+  padding: 25px;
+  border-radius: 10px;
+  width: 800px;
+}
+
+.top {
+  display: flex;
+  gap: 20px;
+  background: #eaeaea;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.top img {
+  width: 300px;
+  border-radius: 8px;
+}
+
+.donation-text {
+  background: #5aa9d6;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.donation-text h2 {
+  margin-bottom: 10px;
+}
+
+/*amounts of money*/
+.amounts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.amounts button {
+  background: #5aa9d6;
+  border: none;
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s all ease-in-out;
+}
+
+.amounts button:hover{
+  background-color: rgb(56, 100, 181);
+}
+
+.amounts .custom {
+  grid-column: span 2;
+}
+
+/*form*/
+.donation-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.donation-form label {
+  margin: 10px 0 5px;
+}
+
+.donation-form input {
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #5aa9d6;
+}
+
+/*footer*/
+footer {
+  background: #3bb3d6;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.contact p {
+  font-size: 12px;
+}

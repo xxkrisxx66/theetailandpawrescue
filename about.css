@@ -1,0 +1,136 @@
+/*start of css*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/*header*/
+header {
+  background: #3bb3d6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+/*nav*/
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s all ease-in-out;
+}
+
+nav a:hover{
+  background-color: rgb(4, 37, 128);
+}
+/*donate*/
+.donate {
+  background: #0c4a8a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s all ease-in-out;
+}
+
+.donate:hover{
+  background-color: rgb(39, 81, 198);
+}
+
+/*about*/
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #8ec1da;
+  padding: 40px;
+}
+
+.about-text h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  width: 50%;
+}
+
+.about-img img {
+  width: 400px;
+  height: auto;
+}
+
+/*mission*/
+.mission {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px;
+}
+
+.mission-img img {
+  width: 400px;
+}
+
+.mission-text {
+  max-width: 500px;
+  text-align: center;
+}
+
+.mission-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/*story*/
+.story {
+  text-align: center;
+  padding: 40px;
+}
+
+.story h2 {
+  font-size: 28px;
+}
+
+.story p {
+  margin-bottom: 20px;
+}
+
+.video img {
+  width: 70%;
+  border-radius: 8px;
+}
+
+/*footer*/
+footer {
+  background: #3bb3d6;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.contact p {
+  font-size: 12px;
+}
